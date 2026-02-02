@@ -42,7 +42,7 @@ Sound texture @ADSR(a,d,s,r) Envelope shaping
 
 _@loop(n){ ... } Repeat block  ['n' here means number of times to repeat like 2 ,3, 4, 7 etc._]
 -----------------
-# What can I make
+# What can I make?
 -----------------
 Do you like music?
 If yes then you can make any type of music you want!
